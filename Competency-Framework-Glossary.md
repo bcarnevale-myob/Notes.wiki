@@ -1,11 +1,11 @@
 **Domain Driven Design (DDD):**
 
 **Architectural Patterns:**
-  *** Service Oriented (SOA)**
-  *** Microservices**
-  *** Asynchronous**
-  *** Event Sourced**
-  *** Serverless**
+  * Service Oriented (SOA)
+  * Microservices
+  * Asynchronous
+  * Event Sourced
+  * Serverless
 
 **Hexagonal (Ports & Adapters) & Layered Architectures:**
 
