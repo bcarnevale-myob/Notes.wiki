@@ -58,6 +58,7 @@
 **Delivery:**
 
 **Trunk Based Development:**
+Where developers collaborate on code in a single branch called ‘trunk’. Best done with short-lived feature branches. It assists with adopting Continuous Integration. This is different to the GitHub Flow Branching Model.
 
 **Sys Prep:**
 
