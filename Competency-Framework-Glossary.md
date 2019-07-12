@@ -56,3 +56,9 @@
 **Security:**
 
 **Delivery:**
+
+**Trunk Based Development:**
+
+**Sys Prep:**
+
+**Defensive Programming:**
