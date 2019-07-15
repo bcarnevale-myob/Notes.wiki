@@ -71,3 +71,7 @@ Use Lazy when:
   1. Something is large
   2. Something is complex
   3. Something has a high chance of changing frequently and you want to use the same version throughout the program
+
+**Byte Order Mark (BMO):**
+A Unicode character with zero-width non-breaking space, used to signal something to a program reading it.
+Can use 'hexdump' to check its existence. If the first three hexadecimals are EF BB BF, that is a BOM.
