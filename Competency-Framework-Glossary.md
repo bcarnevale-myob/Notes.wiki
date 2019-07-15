@@ -63,3 +63,11 @@ Where developers collaborate on code in a single branch called ‘trunk’. Best
 **Sys Prep:**
 
 **Defensive Programming:**
+
+**Lazy:**
+A placeholder. Will only store the value the first time it is called. That value will not change.
+
+Use Lazy when:
+  1. Something is large
+  2. Something is complex
+  3. Something has a high chance of changing frequently and you want to use the same version throughout the program
