@@ -75,3 +75,12 @@ Use Lazy when:
 **Byte Order Mark (BMO):**
 A Unicode character with zero-width non-breaking space, used to signal something to a program reading it.
 Can use 'hexdump <Filename>' to check its existence. If the first three hexadecimals are EF BB BF, that is a BOM.
+
+**Fixture v Mock:**
+
+**try/finall v using:**
+Use using when wrapping a class that has a Dispose() method (a clean up).
+
+**STAThread:**
+
+**Regression Test:**
