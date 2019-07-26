@@ -84,3 +84,6 @@ Use using when wrapping a class that has a Dispose() method (a clean up).
 **STAThread:**
 
 **Regression Test:**
+
+**Deferred Execution:**
+When it is only run when executed otherwise it will not run(won't run until you want the result).
