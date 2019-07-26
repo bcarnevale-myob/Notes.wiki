@@ -86,7 +86,7 @@ Use using when wrapping a class that has a Dispose() method (a clean up).
 **Regression Test:**
 
 **Deferred Execution:**
-When it is only run when executed otherwise it will not run(won't run until you want the result).
+[For Linq queries] The evaluation of an expression is delayed until its realised value is actually required(won't run until you want the result).
 
 **Multi Tenant:**
 Many to one database
