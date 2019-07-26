@@ -78,7 +78,7 @@ Can use 'hexdump <Filename>' to check its existence. If the first three hexadeci
 
 **Fixture v Mock:**
 
-**try/finall v using:**
+**try/finally v using:**
 Use using when wrapping a class that has a Dispose() method (a clean up).
 
 **STAThread:**
