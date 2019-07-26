@@ -87,3 +87,9 @@ Use using when wrapping a class that has a Dispose() method (a clean up).
 
 **Deferred Execution:**
 When it is only run when executed otherwise it will not run(won't run until you want the result).
+
+**Multi Tenant:**
+Many to one database
+
+**Single Tenant:**
+One to one database
