@@ -93,3 +93,8 @@ Many to one database
 
 **Single Tenant:**
 One to one database
+
+**Barrier:**
+Participant
+
+**Mutex:**
