@@ -98,3 +98,11 @@ One to one database
 Participant
 
 **Mutex:**
+
+**awk:**
+
+**Elastic IP:**
+
+**Cloudformation Stack:**
+
+**SDK v Runtime:**
