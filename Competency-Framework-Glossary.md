@@ -109,3 +109,7 @@ Participant
 
 **DLL:**
 Dynamic Link Library. 
+
+A file containing a library of functions and other information that can be accessed by a Windows program (ie. a file that contains instructions that other programs can call upon to do certain things). This way, multiple programs can share the abilities programmed into a single file, and even do so simultaneously.
+
+The data is only put to use in a program when the program actively calls for it instead of having the data always be available in memory.
