@@ -102,6 +102,7 @@ Participant
 **awk:**
 
 **Elastic IP:**
+Associated with your AWS account. It is a static IPv4 address.
 
 **Cloudformation Stack:**
 
