@@ -106,3 +106,6 @@ Participant
 **Cloudformation Stack:**
 
 **SDK v Runtime:**
+
+**DLL:**
+Dynamic Link Library. 
