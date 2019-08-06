@@ -102,7 +102,9 @@ Participant
 **awk:**
 
 **Elastic IP:**
-Associated with your AWS account. It is a static IPv4 address.
+Associated with your AWS account. It is a static IPv4 address. You have the ability to remap the address to another instance.
+
+Elastic IP addresses need to be allocated to your account, they then can be associated with an instance or primary network interface.
 
 **Cloudformation Stack:**
 
