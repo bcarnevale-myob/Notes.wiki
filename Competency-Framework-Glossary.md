@@ -121,5 +121,17 @@ The data is only put to use in a program when the program actively calls for it 
 Used to describe the performance or complexity of an algorithm (ie. how fast a function is growing).
 
 Constant => O(1)
+
 Linear => O(n)
+
 Quadractic => O(n^2)
+
+**BOOKS:**
+- Clean Code
+- Code Complete
+- Gang of Four
+- Refactoring to Patterns
+- Technical communication 
+- Writing for engineers
+- On writing well
+- Head First Design Patterns
