@@ -1,0 +1,11 @@
+**What Is Code?**
+
+https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/
+
+- Everything will eventually be a computer, if it isn't already
+- In a computer, there are many representations for a single thing. For example, the letter 'a'. It is represented by a signal from the keyboard, the version in memory and the lines and circles version sketched on the screen. Not to mention how it is represented when it is reduced to binary data.
+- "If coders don’t run the world, they run the things that run the world"
+- Code is just a sequence of symbols, saved to a file, then the computer turns them into a deed
+- Code is a set of instructions, every character matters
+- Think of things like a tree. For example, menu bar with individual items or email with subject line and addresses
+- 
