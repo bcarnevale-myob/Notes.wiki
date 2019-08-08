@@ -8,4 +8,3 @@ https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/
 - Code is just a sequence of symbols, saved to a file, then the computer turns them into a deed
 - Code is a set of instructions, every character matters
 - Think of things like a tree. For example, menu bar with individual items or email with subject line and addresses
-- 
