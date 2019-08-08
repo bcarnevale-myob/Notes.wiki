@@ -7,5 +7,7 @@
 - Code is a set of instructions, every character matters
 - Think of things like a tree. For example, menu bar with individual items or email with subject line and addresses
 - "Computing treats human language as an arbitrary set of symbols in sequences"
+- Algorithms solve a problem
+- 
 
 **[Why Software is Eating the World](https://a16z.com/2011/08/20/why-software-is-eating-the-world/)**
