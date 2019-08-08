@@ -1,6 +1,4 @@
-**What Is Code?**
-
-https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/
+**[What is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)**
 
 - Everything will eventually be a computer, if it isn't already
 - In a computer, there are many representations for a single thing. For example, the letter 'a'. It is represented by a signal from the keyboard, the version in memory and the lines and circles version sketched on the screen. Not to mention how it is represented when it is reduced to binary data.
@@ -9,6 +7,4 @@ https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/
 - Code is a set of instructions, every character matters
 - Think of things like a tree. For example, menu bar with individual items or email with subject line and addresses
 
-**Why Software is Eating the World**
-
-https://a16z.com/2011/08/20/why-software-is-eating-the-world/
+**[Why Software is Eating the World](https://a16z.com/2011/08/20/why-software-is-eating-the-world/)**
