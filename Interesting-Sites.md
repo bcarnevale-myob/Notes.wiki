@@ -1,0 +1,1 @@
+[Rosetta Code](http://www.rosettacode.org/wiki/Rosetta_Code) : Solutions of the same task in many languages
