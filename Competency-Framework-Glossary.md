@@ -125,13 +125,3 @@ Constant => O(1)
 Linear => O(n)
 
 Quadractic => O(n^2)
-
-**BOOKS:**
-- Clean Code
-- Code Complete
-- Gang of Four
-- Refactoring to Patterns
-- Technical communication 
-- Writing for engineers
-- On writing well
-- Head First Design Patterns
