@@ -8,6 +8,8 @@
 - Think of things like a tree. For example, menu bar with individual items or email with subject line and addresses
 - "Computing treats human language as an arbitrary set of symbols in sequences"
 - Algorithms solve a problem
-- 
+- A programming language is an algorithm management system
+- Computer science is about the efficiency of algorithms 
+- Mock-ups presented as if done by hand even if they are put together by computer, assists the mindset that these aren't to be taken too seriously
 
 **[Why Software is Eating the World](https://a16z.com/2011/08/20/why-software-is-eating-the-world/)**
