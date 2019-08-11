@@ -125,3 +125,9 @@ Constant => O(1)
 Linear => O(n)
 
 Quadractic => O(n^2)
+
+**RDP:**
+Remote Desktop Protocol. Provides the user with a graphical user interface (GUI) to connect to another computer over the internet. The user must employ RDP software and the other computer must run RDP server software.
+
+**IP Whitelisting:**
+A list of trusted IP addresses that you allow to use your domain.
