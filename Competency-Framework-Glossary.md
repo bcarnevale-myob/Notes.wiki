@@ -116,7 +116,8 @@ Associated with your AWS account. It is a static IPv4 address. You have the abil
 
 Elastic IP addresses need to be allocated to your account, they then can be associated with an instance or primary network interface.
 
-**Cloudformation Stack:**
+**CloudFormation Stack:**
+Collection of AWS resources in one single unit.
 
 **SDK v Runtime:**
 
@@ -141,3 +142,6 @@ Remote Desktop Protocol. Provides the user with a graphical user interface (GUI)
 
 **IP Whitelisting:**
 A list of trusted IP addresses that you allow to use your domain.
+
+**KMS:**
+AWS Key Management System. Easy way to manage encryption keys for AWS products. You can use their default key or create your own.
