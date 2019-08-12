@@ -117,9 +117,12 @@ Associated with your AWS account. It is a static IPv4 address. You have the abil
 Elastic IP addresses need to be allocated to your account, they then can be associated with an instance or primary network interface.
 
 **CloudFormation Stack:**
-Collection of AWS resources in one single unit.
+Collection of AWS resources in one single unit. This could include a web server, a database and networking rules.
 
 **SDK v Runtime:**
+SDK (Software Development Kit) is a set of libraries needed to make developing a .NET Core application easier such as the CLI and a compiler.
+
+Runtime is the virtual machine that hosts and runs the application and abstracts all the interaction with the base operating system. It is the instructions (software) that are executed while your program is running.
 
 **DLL:**
 Dynamic Link Library. 
