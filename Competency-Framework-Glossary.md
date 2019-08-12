@@ -84,6 +84,13 @@ Use using when wrapping a class that has a Dispose() method (a clean up).
 **STAThread:**
 
 **Regression Test:**
+Testing already executed test cases to ensure existing functionalities are still working as intended. It is done to make sure new code changes have no side effects.
+
+Used when:
+- There is a change in requirements and code is modified
+- New feature is added
+- Defect fixing
+- Performance issue fix
 
 **Deferred Execution:**
 [For Linq queries] The evaluation of an expression is delayed until its realised value is actually required(won't run until you want the result).
@@ -98,6 +105,9 @@ One to one database
 Participant
 
 **Mutex:**
+Mutual exclusion object. An object that is created to allow multiple program thread to take turns using the same resource (for example, access to a file).
+
+Think of it as, you are in a group and you are only allowed to speak if you are holding the talking stick. You can indicate you want the talking stick but have to wait until you have it to speak. This is essentially how mutex works, the talking stick is Mutex and the people are the threads.
 
 **awk:**
 
