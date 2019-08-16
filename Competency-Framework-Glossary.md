@@ -120,9 +120,9 @@ Elastic IP addresses need to be allocated to your account, they then can be asso
 Collection of AWS resources in one single unit. This could include a web server, a database and networking rules.
 
 **SDK v Runtime:**
-SDK (Software Development Kit) is a set of libraries needed to make developing a .NET Core application easier such as the CLI and a compiler.
+SDK (Software Development Kit) is a set of libraries needed to make developing a .NET Core application easier such as the CLI and a compiler. Is the requirements needed to build the software against the runtime
 
-Runtime is the virtual machine that hosts and runs the application and abstracts all the interaction with the base operating system. It is the instructions (software) that are executed while your program is running.
+Runtime is the virtual machine that hosts and runs the application and abstracts all the interaction with the base operating system. It is the necessities to run the program.
 
 **DLL:**
 Dynamic Link Library. 
