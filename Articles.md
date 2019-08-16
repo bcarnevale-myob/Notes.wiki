@@ -26,5 +26,5 @@
   - Automated testing to protect quality
   - Continuous deployment for fast feedback
 - An agreeance on the idea that quality is more important than deadlines
--  
+- 
 
