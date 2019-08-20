@@ -148,3 +148,9 @@ A list of trusted IP addresses that you allow to use your domain.
 
 **KMS:**
 AWS Key Management System. Easy way to manage encryption keys for AWS products. You can use their default key or create your own.
+
+**Sysprep:**
+Microsofts System Preparation Tool. Used to duplicate an established Windows image across a large number of identical PC's.
+
+**Immutable Deployment:**
+The staging environment, once ready for production does not change. A way to reduce inconsistency in the infrastructure. 
