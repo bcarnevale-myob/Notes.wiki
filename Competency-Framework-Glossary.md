@@ -154,3 +154,6 @@ Microsofts System Preparation Tool. Used to duplicate an established Windows ima
 
 **Immutable Deployment:**
 The staging environment, once ready for production does not change. A way to reduce inconsistency in the infrastructure. 
+
+**AWS Automation Document:**
+A Systems Manager document of type 'Automation'. Steps consisting of actions which determine inputs, behaviour and outputs. These actions are performed on your managed instances. It runs sequentially. 
