@@ -162,4 +162,7 @@ A Systems Manager document of type 'Automation'. Steps consisting of actions whi
 Executing the same test over and over using different input values.
 
 **Creational Patterns:**
-Object creation mechanisms
+
+**Structural Design Patterns:**
+
+**Behavioural Patterns:**
