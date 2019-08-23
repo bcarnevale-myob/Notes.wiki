@@ -157,3 +157,9 @@ The staging environment, once ready for production does not change. A way to red
 
 **AWS Automation Document:**
 A Systems Manager document of type 'Automation'. Steps consisting of actions which determine inputs, behaviour and outputs. These actions are performed on your managed instances. It runs sequentially. 
+
+**Parameterised Testing:**
+Executing the same test over and over using different input values.
+
+**Creational Patterns:**
+Object creation mechanisms
