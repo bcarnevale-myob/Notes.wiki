@@ -28,4 +28,4 @@
 - An agreeance on the idea that quality is more important than deadlines
 
 **[How to Build Good Software](https://www.csc.gov.sg/articles/how-to-build-good-software)**
-
+[Author giving a talk about the article](https://www.youtube.com/watch?v=I8jV1Lg0JAA)
