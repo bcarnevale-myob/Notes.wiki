@@ -26,5 +26,6 @@
   - Automated testing to protect quality
   - Continuous deployment for fast feedback
 - An agreeance on the idea that quality is more important than deadlines
-- 
+
+**[How to Build Good Software](https://www.csc.gov.sg/articles/how-to-build-good-software)**
 
