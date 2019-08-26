@@ -28,4 +28,32 @@
 - An agreeance on the idea that quality is more important than deadlines
 
 **[How to Build Good Software](https://www.csc.gov.sg/articles/how-to-build-good-software)**
+
 [Author giving a talk about the article](https://www.youtube.com/watch?v=I8jV1Lg0JAA)
+
+- Software often gets built to a long list of requirements whilst not completely understanding the problem
+- Characteristics for building good software
+  - Reusing good software is easy
+  - Software is limited by how complex it can get before it breaks down
+  - The main value in software is the knowledge accumulated by the people who produced it
+- Improve chances of success
+  - Start as simple as possible
+  - Seek out problems and iterate
+  - Hire the best engineers you can
+- Reusing software
+  - Use open-source code; it has been built by some of the best engineers
+  - Open source resources
+    - Cassandra: scalable databases built by Facebook
+    - TensorFlow: Google's machine learning
+  - Using open-source give you access to sophisticated technology you may not have been able to build yourself
+  - It is more secure as there are more people fixing vulnerabilities
+- Software is limited by its complexity
+  - Systems can have all the functionality but hated by users because of how confusing it is
+  - Aim for simplicity and intuitiveness
+  - New features mean accumulated complexity which become overwhelming
+  - The bigger the codebase, the higher chance of bugs
+  - Technical debt: rate of work created from new bugs, cancels out the rate of work done for feature development
+  - Alternating cycles of expanding and reducing complexity
+- Software is about developing knowledge more than writing code
+  - You need a lot of bad ideas to find a good one
+  - 
