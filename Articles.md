@@ -58,8 +58,32 @@
   - You need a lot of bad ideas to find a good one
   - Some knowledge is lost every time there is a handover
 - Three principles for good software development
-  1. Start as simple as possible
+  - Start as simple as possible
     - Begin with the simplest version to solve the problem, avoid being a one-stop shop
     - Failure generally comes from the software being too big
-    - Manage by using a priority list, tag absolutely critical features
-    - 
+    - Manage by using a priority list; tag absolutely critical features, high-value additions and nice-to-haves
+    - Managing priority makes explicit the trade-offs for having more features
+  - Seek out problems and iterate
+    - First build bad software then actively seek problems for improvements
+    - Aim is not to build the final product but to identify problems as quickly and cheaply as possible
+    - Non-functional mock-ups to test interface designs
+    - Semi-functional mock-ups to try different features
+    - Prototype code written hastily
+    - The desired output is a clearer understand of the right thing to build, not the code
+    - Small feedback loops = quick and easy correction but miss broader issues
+    - Large feedback loops = catch broader issues, slow and expensive
+    - Strategically fail as fast as possible to get the information you need 
+  - Hire the best engineers you can
+    - "The best engineers are 10 times more productive than an average engineer. Not because they write code 10 times faster. It is because they make better decisions that save 10 times the work"
+    - Knowledge of existing software means minimising amount needed to build from scratch
+    - More knowledge about how to automate routine aspects of the job
+    - Small teams of good engineers are more effective than large teams of average engineers
+    - Make decisions to avoid work
+    - Make good use of available open source code and sophisticated cloud services 
+    - Offload mundane tasks to automated testing and other tools
+    - Adding more software engineers does not make a project grow faster just bigger
+    - More people, more assumptions, more bugs
+- Conclusion
+  - Understand the problem you want to solve
+  - Reuse the right open source code
+  - Automation should be built to handle issues quickly
