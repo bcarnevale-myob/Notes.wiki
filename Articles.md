@@ -56,4 +56,10 @@
   - Alternating cycles of expanding and reducing complexity
 - Software is about developing knowledge more than writing code
   - You need a lot of bad ideas to find a good one
-  - 
+  - Some knowledge is lost every time there is a handover
+- Three principles for good software development
+  1. Start as simple as possible
+    - Begin with the simplest version to solve the problem, avoid being a one-stop shop
+    - Failure generally comes from the software being too big
+    - Manage by using a priority list, tag absolutely critical features
+    - 
