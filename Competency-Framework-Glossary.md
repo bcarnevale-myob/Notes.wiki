@@ -166,3 +166,21 @@ Executing the same test over and over using different input values.
 **Structural Design Patterns:**
 
 **Behavioural Patterns:**
+
+**Publish-subscribe pattern:**
+The publisher sends a message but it is not programmed to send directly to receivers, it does not care if the message has no receivers. The subscribers are the receivers. They express interest in a class of messages to listen out for and be notified when a message is sent.
+
+**SNS Topic:**
+
+**Decorator:**
+Behaviour added to an individual object (it essentially is padding to an object). It allows for functionality to be divided between classes with unique areas of concern (Single Responsibility Principle). 
+
+You have an object that implements Interface A. A decorator will also implement Interface A but add the extra functionality you may need, for example logging. The decorator will take the object into the constructor. That way, the original object you need will be created as intended and then the extra functionality will occur. When you want the object to get called, you call the decorator.
+
+**Single Responsibility Principle:**
+Every module, class or function should have responsibility over a single part of the functionality of the software.
+
+**Semantic Type Checking:**
+
+
+**Breadth First:**
