@@ -182,5 +182,10 @@ Every module, class or function should have responsibility over a single part of
 
 **Semantic Type Checking:**
 
-
 **Breadth First:**
+
+**Sealed (C#):**
+The class cannot be inherited
+
+**Thread-safe:**
+Only manipulates shared-data structures. It ensures all threads behave as intended without unintended interaction
