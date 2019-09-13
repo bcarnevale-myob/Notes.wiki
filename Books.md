@@ -8,3 +8,4 @@ Recommendations
 - On writing well
 - Head First Design Patterns
 - [Troys Recommendations](https://myobconfluence.atlassian.net/wiki/spaces/EN/pages/904168880/Troys+-+Developer+Recommended+Reading+List)
+- [Blameless Post Mortum](https://www.amazon.com/Beyond-Blame-Learning-Failure-Success/dp/1491906413) 
