@@ -192,3 +192,6 @@ Only manipulates shared-data structures. It ensures all threads behave as intend
 
 **Volatile (C#):**
 Using this keyword ensures that you always get the most up-to-date version of the object stored in memory. When a volatile method is updated, it will make a change in the cache of the executing thread as well as flush the cache to the main memory. Local variables cannot be volatile.
+
+**Incidental Duplication:**
+Code that looks the same but represents different behaviours, knowledge or system concepts (the same syntax doesn't mean the same behaviour and knowledge).
