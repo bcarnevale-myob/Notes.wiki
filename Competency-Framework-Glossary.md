@@ -195,3 +195,8 @@ Using this keyword ensures that you always get the most up-to-date version of th
 
 **Incidental Duplication:**
 Code that looks the same but represents different behaviours, knowledge or system concepts (the same syntax doesn't mean the same behaviour and knowledge).
+
+**Postel's Law (ie. Robustness Principle):**
+Be liberal in what you accept and conservative in what you send. 
+
+API's should have very strict standards on what data it sends to clients and be very tolerant of what you get back.
