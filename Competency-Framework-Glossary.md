@@ -200,3 +200,5 @@ Code that looks the same but represents different behaviours, knowledge or syste
 Be liberal in what you accept and conservative in what you send. 
 
 API's should have very strict standards on what data it sends to clients and be very tolerant of what you get back.
+
+**Lateinit:**
