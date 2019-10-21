@@ -5,7 +5,7 @@
 - Linux OS is comprised of
   1. Bootloader
       - Software that manages the boot process of your computer
-  2. Kernal
+  2. Kernel
       - The core system that manages the CPU, memory and peripheral devices
       - The lowest level of the OS
   3. Init System
@@ -150,3 +150,4 @@ The shell is a program that receives commands from the user and gives it to the 
 
 **Order of permissions**: `user` `group` `all`. E.g. `rw-rw-r--` means the owner 'Home' and group members can read and write but not execute. The rest of the world can only read the file
 
+####
