@@ -1,0 +1,152 @@
+## About Linux
+
+- An operating system established in the mid 1990s
+- Android is powered by Linux
+- Linux OS is comprised of
+  1. Bootloader
+      - Software that manages the boot process of your computer
+  2. Kernal
+      - The core system that manages the CPU, memory and peripheral devices
+      - The lowest level of the OS
+  3. Init System
+      - Sub-system that bootstraps the user space and is charged with controlling daemons
+      - Manages the boot process once it is handed over from the Bootloader
+  4. Daemons
+      - Background services (E.g. printing, sound) that start up during boot or after you log into the desktop
+  5. Graphical Server
+      - Sub-system that displays graphics on the monitor
+      - AKA X server or X
+  6. Desktop Environment
+      - What the user interacts with
+      - Each desktop environment includes built-in applications (E.g. file managers, web browsers, games)
+  7. Applications
+      - Software titles that can be easily installed
+      - Most Linux distributions include App Store-like tools (E.g. Ubuntu Linux has Ubuntu Software Centre) 
+
+### Why Linux?
+
+- One of the most reliable computer ecosystems
+- Zero cost of entry
+- Less vulnerable to attacks
+- Open source
+
+### Distributions (or Distro's)
+
+- Different versions to suit different users
+- Popular distro's include
+  - Linux Mint
+  - Ubuntu
+  - Fedora
+
+## 1. Linux Basics
+The shell is a program that receives commands from the user and gives it to the OS to process and then shows an output.
+
+### Basic Commands
+**pwd**: gives the absolute path (path from the root)
+
+**ls**: gives a list of the files that are in the current directory
+
+**cd**: to change the current directory you are in. Use '\' if there is a space between the name of the directory
+
+**mkdir**: to create a new directory
+
+**rmdir**: to remove an empty directory 
+
+**rm**: to delete a directory containing files, use **rm -r** to remove just the directory
+
+**touch**: to create a file
+
+**man**: to know more about a command and how to use it
+
+**-help**: shows which commands can be used
+
+**cp**: copies the file in the path of the first arguments to the path of the second argument
+
+**mv**: moves the file in the path of the first arguments to the path of the second argument
+
+**locate**: locates the file in the Linux system. Use **-i** ignore the case. Use **(*)** at the start of a word to locate a file containing more than one word
+
+**echo**: moves text into a file. Use **>> newfilename** to add the text to the file
+
+**cat**: displays the contents of the file
+
+**nano, vi, jed**: already installed text editors
+
+**sudo**: stands for SuperUser Do. If you want something done with admin or root privileges
+
+**df**: see available disk space. Use **-m** for it to be shown in megabytes
+
+**du**: to know the disk usage of your system. Couple it with the name of a file to show the disk usage of that file
+
+**ls -lah**: to see the file sizes of all files in a directory
+
+**tar**: to work with tarballs. It is couples with many different arguments
+
+**zip, unzip**: to compress and extract files
+
+**uname**: show information about the Linux distro system being used. Add **-a** to print the information about the system
+
+**apt-get**: to install packages. Requires root privileges. E.g. **sudo apt-get install jed**
+
+**chmod +x**: to make a file executable and change the permissions granted to it in the Linux
+
+**hostname**: outputs your hostname. Adding **-I** gives your IP address
+
+**ping**: check your connection to a server
+
+### dir Structure
+
+**/**: the root directory
+
+**/bin**: essential user Binaries
+
+**/sbin**: essential system admin Binaries
+
+**/boot**: static boot files
+
+**/cdrom**: historical mount point point for CD-ROMS. Temporary location for CD-ROMs inserted in the system
+
+**/dev**: device files. Special files that represent devices, they are not actual files 
+
+**/etc**: system-wide configuration files
+
+**/home**: home folder for each user. Contains user's data files and user-specific config files. Each user only has write access to their home directory
+
+**/lib**: essentials shared libraries. Contains libraries needed by the essential binaries
+
+**/lost+found**: recovered files. If the file system crashes, a file system check is performed at next boot. Any corrupted files will be placed here
+
+**/media**: removable media. Contains subdirectories where removable media devices inserted into the computer are mounted.
+
+**/mnt**: temporary mount points. Where system admins mount temporary file systems while using them
+
+**/opt**: optional packages. Contains subdirectories for option software packages
+
+**/proc**: kernel and process files. Contains special files that represent system and process information
+
+**/root**: root home directory. Home directory for the root user (not to be mistaken with **/** which is the system root)
+
+**/run**: application state files. A standard place for applications to store transient files they require such as sockets
+
+**/selinux**: SELinux virtual file system. If the distro uses SELinux for security, this contains special files used by it
+
+**/srv**: service data. Data for services provided by the system
+
+**/tmp**: temporary files. Generally deleted whenever your system is restarted or by other utilities such as tmpwatch
+
+**/usr**: user binaries and read only data. Contains applications and files used by users as opposed to applications and files used by the system
+
+**/var**: variable data files. Writeable counterpart of the /usr directory
+
+### Permissions
+
+**Read (r)**: open and read the file, also list its contents
+
+**Write (w)**: modify contents of the file (on a directory it allows you to add, remove, rename files stored in the directory)
+
+**Execute (x)**: has an extension `.exe` and means it can be run
+
+**-**: no permission
+
+**Order of permissions**: `user` `group` `all`. E.g. `rw-rw-r--` means the owner 'Home' and group members can read and write but not execute. The rest of the world can only read the file
+
