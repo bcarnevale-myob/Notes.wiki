@@ -1,0 +1,60 @@
+- A methodology for building software-as-a-service app that:
+  - Use declarative formats for setup automation
+    - Minimises time and cost for new developers joining the project
+  - Have a clean contract with the underlying operating system
+    - For maximum portability between execution environments
+  - Are suitable for deployment on modern cloud platforms
+    - Removing the need for servers and systems administration
+  - Minimise divergence between development and production
+    - Enabling continuous deployment for max agility
+  - Can scale up without significant changed to tooling, architecture or dev practises
+
+## i. Codebase
+
+- Always tracked in version control
+- One-to-one correlation between the codebase and the app
+  - Multiple codebases != an app = a distribution system
+  - Each individual component is an app
+  - Multiple apps sharing the same code is a violation of TFA
+  - Factor shared code into libraries which can be included in a dependency manager
+- Many deploys (a running instance of the app) -> production and one or more staging sites
+- Codebase is the same across all deploys, although different versions may be active in each deploy
+
+## ii. Dependencies
+
+- Packaging systems used for distributing support libraries (e.g. Rubygems for Ruby)
+- Libraries installed through a packaging system can be installed system-wide (aka site packages)
+- Vendoring or Bundling: Libraries scoped into the directory containing the app
+- **TFA never relies on implicit existence of system-wide packages**
+  - All dependencies are declared via a dependency declaration manifest
+    - Simplifies setup for new developers to the app (e.g. `bundle install`)
+  - Uses a dependency isolation tool to ensure no implicit dependencies leak in from the surrounding system
+  - Applied for both dev and prod
+  - E.g. In Ruby, `Gemfile` manifest for dependency declaration and `bundle  exec` for dependency isolation
+- **TFA do not rely on implicit existance of any system tools**
+  - E.g. `curl` may exist on most systems but there is no guarantee it will exist on all systems
+  - If the app needs to shell out to a system tool, that tool should be vendored into the app
+
+## iii. Config
+
+- Everything that is likely to vary between deploys
+  - Resource handles to the database
+  - Credentials to external services (E.g. AWS S3)
+  - Per-deploy values such as the canonical hostname for the deploys
+- Storing configs as constants in code = violation of TFA
+- **TFA requires strict separation of config from code**
+  - Config varies between deploys, code does not
+- Test: can the codebase be open source at any moment 
+- NB: This does not include internal app config such as `config/routes.rb`
+- Use config files that are not checked into version control
+  - It is easy to mistakingly check in a config file to the repo
+  - Config files may be stored differently making it hard to maintain
+- Use environment variables
+  - Easy to change between deploys without having to change code
+  - Little chance they will be checked into the repo accidentally
+  - Language/OS-agnostic
+- Use grouping of environments named after specific deploys (E.g. development, test, prod)
+  - This method does not scale cleanly
+  - The more deploys created the more names are necessary, managing this becomes difficult
+
+## iv. Backing Services
