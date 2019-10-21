@@ -80,9 +80,9 @@ The shell is a program that receives commands from the user and gives it to the 
 
 **ls -lah**: to see the file sizes of all files in a directory
 
-**tar**: to work with tarballs. It is couples with many different arguments
+**tar**: to work with tarballs (archiving files - making a bunch of files one). It is couples with many different arguments
 
-**zip, unzip**: to compress and extract files
+**zip, unzip**: to archive and compress and then extract files
 
 **uname**: show information about the Linux distro system being used. Add **-a** to print the information about the system
 
