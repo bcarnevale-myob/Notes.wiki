@@ -150,11 +150,30 @@ The shell is a program that receives commands from the user and gives it to the 
 
 **Order of permissions**: `user` `group` `all`. E.g. `rw-rw-r--` means the owner 'Home' and group members can read and write but not execute. The rest of the world can only read the file
 
+### Storage
+
+- Block storage is another name for _block device_
+  - Piece of hardware that is used to store data
+  - The Kernel interfaces with the hardware by referencing fixed-size blocks (chunks of space)
+  - Like an extension od the current filesystem tree
+- Disk partitions
+  - A section of the storage drive that can be treated in the same way as the drive itself
+  - A way to segment available space 
+  - Allows the ability to segment for easy upgrading, multiple operating systems, swap space and specialise filesystems
+- Partitioning formats
+  1. MBR (Master Boot Record)
+      - traditional option
+      - cannot be used for disks over 2TB
+      - max four partitions
+  2. GPT (GUID Partition Table)
+      - many partitions per disk
+      - usually only limited by the OS
+- Formatting and filesystems
+  - 
+
 ## 2. Linux Networking
 
 ### IPs
-
-- 
 
 ### Netmasks
 
