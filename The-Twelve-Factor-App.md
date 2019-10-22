@@ -90,3 +90,9 @@
 - Sticky sessions (violation of TFA): caching user session data in memory of the apps process and expecting future requests from the same visitor to be routed to the same process
 
 ## vii. Port Binding
+
+- **TFA is completely self contained**
+  - No reliance on runtime injection
+  - It exports HTTP as a service by binging to a port and listening to requests coming to that port
+- Use dependency declaration to add a webserver library to the app
+- Port binding means one app can become the backing service for another app
