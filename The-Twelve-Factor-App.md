@@ -58,3 +58,35 @@
   - The more deploys created the more names are necessary, managing this becomes difficult
 
 ## iv. Backing Services
+
+- Any service the app consumes (E.g. datastores like MySQL)
+  - Treat them as attached resources
+- **TFA makes no distinction between local and third party services**
+  - Attached resources are accessed via a URL or other credentials stored in config
+  - Should be able to swap out local and third party without any changes to the apps code
+- Each backing service is a resource
+  - E.g. databased are attached resources, this indicates their loose coupling to the deploy they are attached to
+  - Attached resources should be able to be attached and detached from deploys
+
+## v. Build, Release, Run
+
+- Build and run stages should be strictly seperate
+  - It is impossible to make changes to the code at runtime since there is no way to make changes back to the build stage
+- Transforming codebase into a non-dev deploy
+  1. **Build**: converts a code repo into an executable bundle. Using a version of the code at a specified commit by the deployment process. The build fetches dependencies and compiles binaries and assets
+  2. **Release**: takes the build and combines it with the deploys current config. Ready for execution in the execution environment
+  3. **Run**: aka runtime. Runs the app in the execution environment
+- Rollback tools are used to easily manage reverting to a previous release
+- Each release should have a unique release id and should not be mutated, all changes should be a new release
+- Build stage should be complex and triggered by a developer
+- Run stage should have few moving parts
+
+## vi. Processes
+
+- Execute the app as one or more stateless processes
+- **TFA processes are stateless and share-nothing**
+  - Any data must be stored in a stateful backing service (database)
+- Never assume that anything cached in memory or on disk will be available
+- Sticky sessions (violation of TFA): caching user session data in memory of the apps process and expecting future requests from the same visitor to be routed to the same process
+
+## vii. Port Binding
