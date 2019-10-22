@@ -150,4 +150,16 @@ The shell is a program that receives commands from the user and gives it to the 
 
 **Order of permissions**: `user` `group` `all`. E.g. `rw-rw-r--` means the owner 'Home' and group members can read and write but not execute. The rest of the world can only read the file
 
-####
+## 2. Linux Networking
+
+### IPs
+
+- 
+
+### Netmasks
+
+### DNS
+
+### HTTP
+
+### OSI
