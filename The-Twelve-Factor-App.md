@@ -96,3 +96,18 @@
   - It exports HTTP as a service by binging to a port and listening to requests coming to that port
 - Use dependency declaration to add a webserver library to the app
 - Port binding means one app can become the backing service for another app
+
+## viii. Concurrency
+
+- Scale out via the Process Model
+- Process model: dividing workload and scaling up. Running program = process
+- Architecture of the app can handle diverse workloads by assigning each type of work to a process type
+  - E.g. HTTP request can be handled by a web process, while a long-running background task handled by a worker process
+  - Does not exclude individual processes from handling their own internal multiplexing via threads inside the runtime VM
+- Following the share-nothing and horizontal partitionable nature of a TFA, means adding concurrency should be simple and reliable
+- Process formation: array of process types and number of processes of each type
+- Should rely on the OS process manager to manage output streams, respond to crashed processes and handle user-initiated restarts and shutdowns
+
+## iv. Disposability
+
+- 
