@@ -169,7 +169,8 @@ The shell is a program that receives commands from the user and gives it to the 
       - many partitions per disk
       - usually only limited by the OS
 - Formatting and filesystems
-  - 
+  - For the drive to be able to use a disk, it must be formatted
+  - Formatting: the process of writing a filesystem
 
 ## 2. Linux Networking
 
