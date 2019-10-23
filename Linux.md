@@ -155,7 +155,7 @@ The shell is a program that receives commands from the user and gives it to the 
 - Block storage is another name for _block device_
   - Piece of hardware that is used to store data
   - The Kernel interfaces with the hardware by referencing fixed-size blocks (chunks of space)
-  - Like an extension od the current filesystem tree
+  - Like an extension of the current filesystem tree
 - Disk partitions
   - A section of the storage drive that can be treated in the same way as the drive itself
   - A way to segment available space 
@@ -170,13 +170,25 @@ The shell is a program that receives commands from the user and gives it to the 
       - usually only limited by the OS
 - Formatting and filesystems
   - For the drive to be able to use a disk, it must be formatted
-  - Formatting: the process of writing a filesystem
+  - **Formatting**: the process of writing a filesystem to the disk and preparing it for file operations
+  - **Filesystems**: system that structure data and controls how information is written to and retrieved from the underlying disk
+  - No filesystem means you cannot use the storage device for file-related operations
+  - There are many different file systems
 
 ## 2. Linux Networking
 
 ### IPs
 
+- **Internet Protocol**: the method or protocol by which data is sent from one computer to another on the internet
+  - Rules for exchanging messages between computers across a single network or a series of interconnected networks using the IP Suite (TCP/IP)
+  - Delivery of datagrams from the source host (source computer) to the destination host (receiving computer)
+  - Connectionless protocol - circuit to receiver does not need to be set up before transmission
+- **IP Address**: numerical label assigned to each device connected to a computer network that uses IP for communication
+
 ### Netmasks
+
+- 32-bit binary mask used to divide an IP address into subnets and specify the networks available hosts
+- Two possible addresses represented as the final byte are always pre-assigned and unavailable for custom assignment
 
 ### DNS
 
