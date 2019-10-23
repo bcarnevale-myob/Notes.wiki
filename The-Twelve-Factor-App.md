@@ -132,3 +132,15 @@
 
 ## x. Dev/Prod Parity
 
+- **Keep dev, staging and prod as similar as possible**
+- Gaps between dev and prod
+  1. Time gap
+      - working on code for days, weeks, months to go to prod
+  2. Personnel gap
+      - devs write code, ops engineers deploy it
+  3. Tools gap
+      - tools vary from dev to prod
+- **TFA is designed for continuous deployment** keeping the gap between dev and prod small
+- Making the gap smaller
+  1. Deploy code within hours or minutes
+  2. Devs closely involved in deploying 
