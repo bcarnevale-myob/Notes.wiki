@@ -110,4 +110,25 @@
 
 ## iv. Disposability
 
-- 
+- Processes should be disposable - can be started or stopped at a moment's notice
+- Facilitates
+  - Fast elastic scaling
+  - Rapid deployment of code/config changes
+  - Robustness of prod deploys
+- Strive to minimise start up time
+  - Allows for agility in the release process/scaling up
+  - Aids robustness (process manager can more easily move processes to new physical machines)
+- Graceful shutdown when a SIGTERM (termination request) is received from the process manager
+  - Web process shutdown
+    - Ceasing to listen to the service port (refusing any new request)
+    - Allow current requests to finish
+    - HTTP requests are short (no more than a few seconds)
+      - For long polling, client should be able to attempt to reconnect when the connection is lost
+  - Worker process shutdown
+    - Returning to the current job to the work queue
+- Robust against sudden death (failure in the underlying hardware)
+  - Use a robust queueing backend
+- **Handle unexpected, non-graceful terminations**
+
+## x. Dev/Prod Parity
+
