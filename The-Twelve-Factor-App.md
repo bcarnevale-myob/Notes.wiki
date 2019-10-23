@@ -144,3 +144,27 @@
 - Making the gap smaller
   1. Deploy code within hours or minutes
   2. Devs closely involved in deploying 
+  3. Keep dev and prod as similar as possible
+- **Backing services such as DB's is where parity is important**
+  - Can use lightweight for local and more robust for production (E.g. SQLite and PostgreSQL)
+  - Could mean tiny incompatibilities appear, meaning tests in dev and staging pass and fail in prod
+  - Creates friction in continuous deployment
+
+## xi. Logs
+
+- Visibility into the behaviour of the running app
+- Stream of events collected from the output streams of all running processes and backing services
+  - Flow continuously as long as the app is running
+- **TFA never concerns itself with routing or storage of its output stream**
+- Allows for
+  1. Finding specific events in the past
+  2. Large scale graphing of trends (E.g. requests per minute)
+  3. Active alerting
+
+## xii. Admin Processes
+
+- Run admin/management tasks as a one-off process
+  - DB migrations
+  - Running console
+  - Running one-time scripts
+- Should be run in an identical environment and run against a release
