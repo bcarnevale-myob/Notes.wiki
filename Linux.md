@@ -144,7 +144,7 @@ The shell is a program that receives commands from the user and gives it to the 
 
 **Write (w)**: modify contents of the file (on a directory it allows you to add, remove, rename files stored in the directory)
 
-**Execute (x)**: has an extension `.exe` and means it can be run
+**Execute (x)**: means it can be run
 
 **-**: no permission
 
