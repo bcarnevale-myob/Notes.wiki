@@ -5,6 +5,7 @@
 - Linux OS is comprised of
   1. Bootloader
       - Software that manages the boot process of your computer
+      - Software that runs pre-kernel, tells which kernel to run
   2. Kernel
       - The core system that manages the CPU, memory and peripheral devices
       - The lowest level of the OS
