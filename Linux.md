@@ -95,6 +95,8 @@ The shell is a program that receives commands from the user and gives it to the 
 
 **ping**: check your connection to a server
 
+**dig <url> +trace**: shows all calls made
+
 ### dir Structure
 
 **/**: the root directory
