@@ -184,13 +184,23 @@ The shell is a program that receives commands from the user and gives it to the 
   - Delivery of datagrams from the source host (source computer) to the destination host (receiving computer)
   - Connectionless protocol - circuit to receiver does not need to be set up before transmission
 - **IP Address**: numerical label assigned to each device connected to a computer network that uses IP for communication
+  - A way for computers and other devices to communicate using IP addresses to identify each other on the internet
 
 ### Netmasks
 
 - 32-bit binary mask used to divide an IP address into subnets and specify the networks available hosts
 - Two possible addresses represented as the final byte are always pre-assigned and unavailable for custom assignment
 
-### DNS
+### DNS (Domain Name System)
+
+- Searching for a website in a browser
+  1. Browser and OS check their cache first to see if they know the IP 
+  2. ISP (internet service provider) then checks it's cache
+  3. Root knows where to locate the .COM TLD (top level domain)
+      - Root server sits at the top of the DNS hierarchy
+      - Coordination of TLDs belong to the ICANN (Internet Corporation for Assigned Names and Numbers)
+      - TLDs include .NET .ORG .EDU etc
+  4. .COM TLD
 
 ### HTTP
 
