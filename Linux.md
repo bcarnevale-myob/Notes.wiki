@@ -188,6 +188,7 @@ The shell is a program that receives commands from the user and gives it to the 
   - Connectionless protocol - circuit to receiver does not need to be set up before transmission
 - **IP Address**: numerical label assigned to each device connected to a computer network that uses IP for communication
   - A way for computers and other devices to communicate using IP addresses to identify each other on the internet
+  - IPv4: An addressing system that is a sequence of four sets of numbers separated by dots
 
 ### Netmasks
 
@@ -197,13 +198,23 @@ The shell is a program that receives commands from the user and gives it to the 
 ### DNS (Domain Name System)
 
 - Searching for a website in a browser
-  1. Browser and OS check their cache first to see if they know the IP 
-  2. ISP (internet service provider) then checks it's cache
-  3. Root knows where to locate the .COM TLD (top level domain)
-      - Root server sits at the top of the DNS hierarchy
+  1. Local cache check: Browser and OS check their cache first to see if they know the IP address of the domain
+      - Time to Live setting: sets how long an IP should be stored for
+  2. Recursive DNS server: ISP (internet service provider) assigns us their default DNS servers. DNS then checks it's cache
+  3. Root name servers redirects the request to the name servers for your TLD (top level domain, e.g. .CO
+M)
+      - Root server sits at the top of the DNS hierarchy (a gatekeeper)
       - Coordination of TLDs belong to the ICANN (Internet Corporation for Assigned Names and Numbers)
       - TLDs include .NET .ORG .EDU etc
-  4. .COM TLD
+  4. TLD servers
+      - Each domain ending (E.g. .COM .ORG) has it's own name servers
+      - Finds the authoritative name servers through the domain registrar
+  5. Name server gives resolver the IP address of the domain
+      - Usually there is more than one name server attached to any domain name, increasing the DNS zone availability
+      - Any name server could be queried, the workload is distributed 
+  6. Resolver gives the OS the IP address of the domain
+  7. The OS sends the IP address to the browser
+  8. The browser loads the HTML
 
 ### HTTP
 
