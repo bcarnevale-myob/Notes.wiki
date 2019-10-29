@@ -244,6 +244,6 @@ M)
 - Open Systems Interconnection
 - Reference model for how applications communicate over a network
 - Seven layers of the OSI model
-  7. Application: Enables user to interact with the application or network
-  6. Presentation: Translates or formats data for the application layer
-  5. 
+  - 7. Application: Enables user to interact with the application or network
+  - 6. Presentation: Translates or formats data for the application layer
+  - 5. 
