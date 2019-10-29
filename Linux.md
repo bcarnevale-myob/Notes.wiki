@@ -238,6 +238,8 @@ The shell is a program that receives commands from the user and gives it to the 
   - Client sends a HTTP request to the web
   - Server returns a HTTP response (output) to the browser
   - E.g. browser requests a HTML page, server returns a HTML file
+- _Static web server_: server sends files "as-is" to your browser
+- _Dynamic web server_: application server updates hosted files before sending them to browser 
 
 ### OSI
 
