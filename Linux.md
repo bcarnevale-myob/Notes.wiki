@@ -189,13 +189,26 @@ The shell is a program that receives commands from the user and gives it to the 
 - **IP Address**: numerical label assigned to each device connected to a computer network that uses IP for communication
   - A way for computers and other devices to communicate using IP addresses to identify each other on the internet
   - IPv4: An addressing system that is a sequence of four sets of numbers separated by dots
+  - IP address has two components <network><host>
+    - Subnetting divides the host part <network><subnet><host>
 
 ### Netmasks
 
 - **Mask**: a special value that acts as a data filter
   - Reveals, conceals and alters digital information
+  - Masks an IP address (sets network bits to all "1" and host bits to all "0")
 - 32-bit binary mask used to divide an IP address into subnets and _specify the networks available hosts_
+  - **A method to define a range of IP addresses**
 - Two possible addresses represented as the final byte are always pre-assigned and unavailable for custom assignment
+  - The "0" address is assigned to a network address
+  - The "255" address is assigned to a broadcast address
+- _Reason_: IPv4 address exhaustion
+
+### CIDR (Class Inter-Domain Routing)
+
+- A way to allow more flexible allocation of IP addresses
+- <IP Address>/<IP Network Prefix>
+  - IP network prefix determines how many IP addresses within a particular host section
 
 ### DNS (Domain Name System)
 
@@ -220,4 +233,17 @@ M)
 
 ### HTTP
 
+- Hyper Text Transfer Protocol
+- Communication between web clients (browsers) and web servers
+  - Client sends a HTTP request to the web
+  - Server returns a HTTP response (output) to the browser
+  - E.g. browser requests a HTML page, server returns a HTML file
+
 ### OSI
+
+- Open Systems Interconnection
+- Reference model for how applications communicate over a network
+- Seven layers of the OSI model
+  7. Application: Enables user to interact with the application or network
+  6. Presentation: Translates or formats data for the application layer
+  5. 
