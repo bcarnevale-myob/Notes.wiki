@@ -231,6 +231,8 @@ The shell is a program that receives commands from the user and gives it to the 
   7. The OS sends the IP address to the browser
   8. The browser loads the HTML
 
+[What happens when you hit enter on a URL](https://medium.com/@maneesha.wijesinghe1/what-happens-when-you-type-an-url-in-the-browser-and-press-enter-bb0aa2449c1a)
+
 ### HTTP
 
 - Hyper Text Transfer Protocol
