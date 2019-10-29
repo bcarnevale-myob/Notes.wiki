@@ -209,6 +209,7 @@ The shell is a program that receives commands from the user and gives it to the 
 - A way to allow more flexible allocation of IP addresses
 - <IP Address>/<IP Network Prefix>
   - IP network prefix determines how many IP addresses within a particular host section
+    - Another way of representing a netmask
 
 ### DNS (Domain Name System)
 
@@ -216,8 +217,7 @@ The shell is a program that receives commands from the user and gives it to the 
   1. Local cache check: Browser and OS check their cache first to see if they know the IP address of the domain
       - Time to Live setting: sets how long an IP should be stored for
   2. Recursive DNS server: ISP (internet service provider) assigns us their default DNS servers. DNS then checks it's cache
-  3. Root name servers redirects the request to the name servers for your TLD (top level domain, e.g. .CO
-M)
+  3. Root name servers redirects the request to the name servers for your TLD (top level domain, e.g. .COM)
       - Root server sits at the top of the DNS hierarchy (a gatekeeper)
       - Coordination of TLDs belong to the ICANN (Internet Corporation for Assigned Names and Numbers)
       - TLDs include .NET .ORG .EDU etc
@@ -246,4 +246,8 @@ M)
 - Seven layers of the OSI model
   - SEVEN. Application: Enables user to interact with the application or network
   - SIX. Presentation: Translates or formats data for the application layer
-  - FIVE. 
+  - FIVE. Session: Set up, terminates and coordinates communication between applications
+  - FOUR. Transport: Responsible for transferring data across a network (E.g. TCP)
+  - THREE. Network: Move data through the networks with correct network addresses
+  - TWO. Data-Link: Protocol layer in a program that handles the moving of data into and out of a physical link in a network
+  - ONE. Physical. Transports data using interfaces, sending computer bits from one device to another along the network
