@@ -192,7 +192,9 @@ The shell is a program that receives commands from the user and gives it to the 
 
 ### Netmasks
 
-- 32-bit binary mask used to divide an IP address into subnets and specify the networks available hosts
+- **Mask**: a special value that acts as a data filter
+  - Reveals, conceals and alters digital information
+- 32-bit binary mask used to divide an IP address into subnets and _specify the networks available hosts_
 - Two possible addresses represented as the final byte are always pre-assigned and unavailable for custom assignment
 
 ### DNS (Domain Name System)
