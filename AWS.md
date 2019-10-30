@@ -11,6 +11,16 @@
 
 ## DNS
 
+- Amazon Route 53
+- Highly scaleable and reliable
+- Three main functions
+  1. Register domain names
+  2. Route internet traffic to the resources in your domain
+  3. Send health checks
+
 ## BGP
+
+- Border gateway protocol
+- 
 
 ## CDN
