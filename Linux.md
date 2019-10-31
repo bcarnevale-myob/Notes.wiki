@@ -180,6 +180,9 @@ The shell is a program that receives commands from the user and gives it to the 
 
 ## 2. Linux Networking
 
+- **etc/hosts**: local files to map hostnames to IP addresses
+- **etc/resolv.conf**: configuration file for the DNS resolver
+
 ### IPs
 
 - **Internet Protocol**: the method or protocol by which data is sent from one computer to another on the internet
@@ -286,3 +289,10 @@ The shell is a program that receives commands from the user and gives it to the 
   - Arranges data packets in an order specified
   - Used by HTTP, HTTPs
   - Guarantee data transferred remains in same order which it is sent
+
+## Three Way Handshake
+
+- Way to establish a connection 
+1. Client send SYN data packet
+2. Target returns a confirmation receipt - SYN/ACK packet
+3. Client responds with a ACK packet
