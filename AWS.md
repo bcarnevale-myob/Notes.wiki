@@ -21,6 +21,15 @@
 ## BGP
 
 - Border gateway protocol
-- 
+- A way to make routing decisions
+- _Autonomous System_: network controlled by a single entity (typically an ISP)
+- **Peering**: two routers that have established a TCP connection for exchanging BGP information
+- Once a BGP session is established, routers advertise a list of network routes that they have access to which assists with finding the shortest path
 
 ## CDN
+
+- Content Delivery Network (Amazon CloudFront)
+- A geographically distributed group of servers which work together to provide fast delivery of internet content
+- Most web traffic is served through a CDN
+- Benefits
+  - Improving load times 
