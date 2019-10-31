@@ -242,6 +242,7 @@ The shell is a program that receives commands from the user and gives it to the 
   - E.g. browser requests a HTML page, server returns a HTML file
 - _Static web server_: server sends files "as-is" to your browser
 - _Dynamic web server_: application server updates hosted files before sending them to browser 
+- _Options HTTP request_: returns data describing what other methods and operations the server supports
 
 ### OSI
 
@@ -255,3 +256,33 @@ The shell is a program that receives commands from the user and gives it to the 
   - THREE. Network: Move data through the networks with correct network addresses
   - TWO. Data-Link: Protocol layer in a program that handles the moving of data into and out of a physical link in a network
   - ONE. Physical. Transports data using interfaces, sending computer bits from one device to another along the network
+
+### TTL
+
+- Time to live: how long DNS information should be cached
+- When to keep TTL's _short_
+  - If there is a rule applied to the record that dynamically updated an endpoint (they would receive an unavailable endpoint until the cache refreshes)
+  - For critical records
+  - When making record changes
+  - When user's location impacts the endpoint
+- When to make TTL's _long_
+  - The more the authoritative name server is queried the more it will cost, therefore have longer TTL
+  - When you have a MX record, DKIM and SPF record or TXT record
+  - Records that point to a web server or CDN, A and CNAME record
+
+### UDP v TCP
+
+- UDP = connectionless
+  - Message transport > one program can send a load of packets to another 
+  - Fast efficient transmission
+  - Small queries, lots of clients
+  - Used by DNS
+  - No order of data packets
+  - No guarantee the packets sent are reached
+- TCP = connection orientated
+  - Message makes its way from one computer to another
+  - High reliability requirement
+  - Transmission time is not critical
+  - Arranges data packets in an order specified
+  - Used by HTTP, HTTPs
+  - Guarantee data transferred remains in same order which it is sent
