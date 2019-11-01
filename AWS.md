@@ -9,6 +9,24 @@
 - **Internet gateway**: allows communication between instances in your VPC
 - **VPC endpoint**: allows you to privately connect to your VPC
 
+## Security Groups (SG)
+
+- Virtual firewall that controls traffic for one or more instances
+- Default security groups are applied to instances if one is not specified
+- Specify rules that allow traffic to and from associated instances
+
+## NACL
+
+- Network access control list
+
+## Routing Table
+
+- Set of rules (routes) that determines where network traffic is directed
+
+## Gateway
+
+- A service for creating, publishing, maintaining, monitoring, and securing REST and WebSocket APIs at any scale
+
 ## DNS
 
 - Amazon Route 53
