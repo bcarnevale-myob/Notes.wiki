@@ -18,6 +18,9 @@
 ## NACL
 
 - Network access control list
+- Optional layer of security for the VPC
+- Controls traffic in and out of one or more subnets
+- 
 
 ## Routing Table
 
