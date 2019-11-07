@@ -20,7 +20,14 @@
 - Network access control list
 - Optional layer of security for the VPC
 - Controls traffic in and out of one or more subnets
-- 
+- _Rule Number_: Rules are evaluated starting at the lowest number. As soon as a rule matches traffic, it is applied
+- _Type_: type of traffic
+- _Protocol_: can specify any protocol that has a standard protocol number
+- _Port range_: listening port or port range for the traffic
+- _Source_: source of traffic (inbound rules only)
+- _Destination_: destination of traffic (outbound rules only)
+- _Allow/Deny_: whether to allow or deny traffic
+- **Default**: configured to allow all traffic to flow in and out of subnets
 
 ## Routing Table
 
@@ -29,6 +36,12 @@
 ## Gateway
 
 - A service for creating, publishing, maintaining, monitoring, and securing REST and WebSocket APIs at any scale
+- Internet gateway: allows instances in the VPC to communicate with each other and the internet
+  - To use, subnets route table should contain a route that directs internet bound traffic to the internet gateway
+ 
+## Subnets
+
+- _Public_: associated with a route table that has a route to internet gateway
 
 ## DNS
 
