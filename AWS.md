@@ -32,6 +32,12 @@
 ## Routing Table
 
 - Set of rules (routes) that determines where network traffic is directed
+- _Main Route Table_: the route table that automatically comes with your VPC. Controls routing for all your subnets that are not explicitly associated with any other route table 
+- _Custom Route Table_: route table your create for your VPC
+- _Route table association_: association between route table and subnet
+- _Destination_: destination CIDR where you want your traffic from the subnet to go
+- _Target_: the target in which to send the destination traffic (e.g. internet gateway)
+- _Local Route_: default route for communication within the VPC
 
 ## Gateway
 
