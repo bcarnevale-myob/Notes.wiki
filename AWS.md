@@ -48,10 +48,11 @@
 ## Subnets
 
 - _Public_: associated with a route table that has a route to internet gateway
+- 
 
 ## DNS
 
-- Amazon Route 53
+- Amazon Route 53 (DNS service)
 - Highly scaleable and reliable
 - Three main functions
   1. Register domain names
