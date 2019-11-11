@@ -74,3 +74,15 @@
 - Most web traffic is served through a CDN
 - Benefits
   - Improving load times 
+
+### Checkback
+
+1. Can all IP addresses in the range be used
+2. How many AZ's in each region
+3. Does SG just control outgoing
+4. What do you specify in SG
+5. What do you specify in NACL
+6. NACL v SG
+7. NAT stands for
+8. How does a route table know where to send the packet
+9. What is Route 53 hosted zone called in DNS standards
