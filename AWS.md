@@ -78,11 +78,49 @@
 ### Checkback
 
 1. Can all IP addresses in the range be used
-2. How many AZ's in each region
+
+- There are reserved IP addresses
+  - network address of all 0's = this network, sending broadcast messages to the network
+  - network address all 1's = all networks, sending broadcast messages to all networks
+  - entire all 0's = any network
+  - entire all 1's = all hosts in network
+
+2. How many AZ's in each region\
+
+- 66 AZ's in 21 regions
+
 3. Does SG just control outgoing
+
+- inbound and outbound traffic
+
 4. What do you specify in SG
+
+- the inbound and outbound traffic you want to allow
+
 5. What do you specify in NACL
+
+- the inbound and outbound traffic you want to allow
+
 6. NACL v SG
+
+- NACL on subnet
+- SG on instance
+- NACL is stateless, changes applied to incoming will not be automatically applied to outgoing
+- SG is stateful, changes applied to incoming will automatically be applied to outgoing
+- NACL support allow and deny rules
+- SG everything is set to deny but can apply allow rules
+- NACL apply rules by number order
+- SG apply all rules
+- SG is first layer of defence, NACL is second
+
 7. NAT stands for
+
+- network address translation
+
 8. How does a route table know where to send the packet
+
+- 
+
 9. What is Route 53 hosted zone called in DNS standards
+
+- 
