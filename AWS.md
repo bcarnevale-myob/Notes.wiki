@@ -123,4 +123,4 @@
 
 9. What is Route 53 hosted zone called in DNS standards
 
-- 
+- A collection of records managed together
