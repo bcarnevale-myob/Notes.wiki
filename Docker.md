@@ -2,7 +2,7 @@
 
 image = template for the environment you want to run
 
-container = when you run an image
+container = running instance of an image
 
 - makes it easier to work on projects with others, environment is aligned
 
