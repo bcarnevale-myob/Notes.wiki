@@ -1,10 +1,10 @@
 ## Basics
 
 image = template for the environment you want to run
+
 container = when you run an image
 
-- sandbox projects
-- makes it easier to work on projects with others
+- makes it easier to work on projects with others, environment is aligned
 
 - Provides abstraction of OS level visualisation
 - **Containers** - running instance of an image
@@ -39,7 +39,7 @@ container = when you run an image
 
 ## Compose
 
-- Applications have multiple components (or containers)
+- Applications have multiple components (or containers) > multi-container Docker applications
 - Easily define and run multi container applications 
 - `docker-compose.yml`
 - `docker-compose up` create and start containers
@@ -58,3 +58,23 @@ container = when you run an image
 - host: want container to not have network isolation
 - none: no networking
 - Each container can access all containers defined in the docker compose file because docker compose creates its own virtual network
+- **Bridge**: default network driver, usually used when application is run in standalone containers that need to communicate
+  - default bridge: when you spin up a container and don't explicitly define the network, they join this one
+    - containers can talk to each other via IP address, not container name through default bridge
+  - custom bridge
+    - containers can communicate via container name
+- **host**: for standalone containers
+- Container network model: formalises steps required to provide networking for containers, which providing an abstraction that can be used to support multiple network drivers
+
+## Volumes
+
+- The preferred mechanism for persisting data generating by and used by Docker containers
+- Ability to remove a container but still have the data
+- Decoupling a container from storage
+- share volume (storage/data)
+- bind mount: a file or directory on the host machine is mounted into a container. Use a physical location instead of a volume
+
+## Multi stage builds
+
+- multiple froms in a Dockerfile
+- ability to use artefacts from other images and copy them onto the next
