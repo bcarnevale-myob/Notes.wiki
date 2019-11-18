@@ -65,6 +65,12 @@ container = running instance of an image
     - containers can communicate via container name
 - **host**: for standalone containers
 - Container network model: formalises steps required to provide networking for containers, which providing an abstraction that can be used to support multiple network drivers
+- overlay driver: multi host container
+  - used for encapsulation across the physical network
+  - instead of containers being NAT'd across to each other they can go across the overlay network
+- Network gateway is usually the first IP of the range that is assigned to the network
+- a container can be attached to multiple networks (can sit in the front and backend)
+
 
 ## Volumes
 
@@ -78,3 +84,19 @@ container = running instance of an image
 
 - multiple froms in a Dockerfile
 - ability to use artefacts from other images and copy them onto the next
+
+## Swarm
+
+- Multiple servers that can communicate with each other
+- Each server runs containers
+- For scalability, fault tolerance, simplicity and automation (eg. 2 containers in one machine, this is an automation tool)
+- Stack = list of services
+- `docker swarm init`
+- when a swarm is initialised it is the manager, others can join
+
+## Life of a packet
+
+- Overlays: adds a level of complexity
+  - L2 network built on top of the network you already have
+  - gives more IP space
+  - handle more routes
