@@ -23,4 +23,28 @@
 - _kubectl_: k8s cli manage and deploy applications on clusters
   - `kubectl run <name>` = deploy an application on cluster
 
+## Services
+
+### NodePort service
+
+- Map requests through the node
+- listen to a port on the node and forward the request to the pods
+- Target port: (where the service forwards the request to) Port on the pod where the web server is running
+- Port: port on the service object
+- Service: virtual server inside the node, inside the cluster it has its own IP (ClusterIP of the service)
+- NodePort: port on the node to access the web externally
+  - must be in range 30000 - 32767
+- Ports are specified under the `spec` in the yml file
+  - only mandatory field is `port`
+  - if no target port, it is assumed to be port
+  - if no node port, a free port between range is allocated
+
+### ClusterIP
+
+- Service created a virtual IP inside the cluster to enable communication between different services
+
+### Load balancers
+
+- Provisions a load balancer for the application in supported cloud providers
+
 ## Basic Concepts
