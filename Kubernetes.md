@@ -20,6 +20,7 @@
 ### Master Nodes
 
 - provides clusters control plane
+- A cluster can have more than one master node
 
 **kube-controller-manager**
 
@@ -28,6 +29,9 @@
   - replication controller: maintaining the correct number of pods 
   - endpoints controller: populates endpoint object
   - service account & token controller: api access tokens for new namespaces
+- operator pattern
+- controllers are reactive, watches when a user creates something and creates what is needed for that
+- lives on all nodes however only one is active at any one time
 
 **cloud-controller-manager**
 
@@ -43,15 +47,25 @@
 **etcd**
 
 - key value store
+- every master has a copy of etcd
+- central database to store state of the cluster
+- single source fo truth for all nodes
 
 **kube-apiserver**
 
 - expose the k8s API (i.e. the UI for k8s control plane)
 - scales horizontally = scales by deploying more instances
+- what you send your yml files to
+- how everything connects up
+- gatekeeper to the cluster
+- `kubectl`
 
 **kube-scheduler**
 
 - watches newly created pods that have no node assigned, then selects a node for them to run on
+- watches the api server, decides which node a pod will be assigned to
+- lives on all nodes however only one is active at any one time
+- selects appropriate nodes according to memory etc
 
 ### Worker Nodes
 
@@ -59,12 +73,19 @@
 
 - agent that runs on each node in a cluster to make sure that containers are running in a pod
 - ensures containers described in PodSpecs are running and healthy 
+  - if the issue is with pod, it will try to restart the pod on the same node
+  - if the issue is with the worker node, this is a node failure
+- on every node
+- talks to the container runtime and makes the container real
+- checks on the containers and reports back
 
 **kube-proxy**
 
 - a network proxy
 - maintains network rules on nodes
 - uses OS system packet filtering layer, otherwise forwards the traffic itself
+- makes services real
+- exposes services to the outside world
 
 **container runtime**
 
@@ -87,7 +108,16 @@
 - _kubectl_: k8s cli manage and deploy applications on clusters
   - `kubectl run <name>` = deploy an application on cluster
 
+## Pods
+
+- a wrapper around containers
+- can host one or more containers, usually just one
+
 ## Services
+
+- selector that points it to a pod
+- has a port (can have multiple)
+- gets a ClusterIP
 
 ### NodePort service
 
@@ -102,13 +132,31 @@
   - only mandatory field is `port`
   - if no target port, it is assumed to be port
   - if no node port, a free port between range is allocated
+- Use NodePort to reach IP tables on Nodes
 
 ### ClusterIP
 
 - Service created a virtual IP inside the cluster to enable communication between different services
+- Use ClusterIP because it never changes whereas pod IP will change
+  - Uses abstraction
 
 ### Load balancers
 
 - Provisions a load balancer for the application in supported cloud providers
+- cloud provider makes the load balancer which then points to the NodePort
 
-## Basic Concepts
+## Network
+
+- every pod has a unique IP
+- nodes have a unique IP and a CIDR range
+- all pods can communicate with other pods without NAT
+- all nodes and pods can communicate with each other without NAT
+
+## Ingress Controller
+
+- Ingress is a set of rules
+- controllers enforce these rules
+
+## Namespace
+
+- 
