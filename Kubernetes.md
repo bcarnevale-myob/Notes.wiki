@@ -151,11 +151,15 @@
 - nodes have a unique IP and a CIDR range
 - all pods can communicate with other pods without NAT
 - all nodes and pods can communicate with each other without NAT
+- Pods can communicate regardless of what node they sit on
 
 ## Ingress Controller
 
 - Ingress is a set of rules
 - controllers enforce these rules
+- A proxy
+- how traffic is routed
+- allows for multiple services to be deployed and all be access through the one ingress controller
 
 ## Namespace
 
