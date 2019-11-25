@@ -90,6 +90,8 @@
   - Any data must be stored in a stateful backing service (database)
 - Never assume that anything cached in memory or on disk will be available
 - Sticky sessions (violation of TFA): caching user session data in memory of the apps process and expecting future requests from the same visitor to be routed to the same process
+  - Load balancer has to hold onto information
+  - Sticky sessions don't work for scaling out
 
 ## vii. Port Binding
 
