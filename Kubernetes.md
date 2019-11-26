@@ -16,6 +16,9 @@
 - **Nodes**: machine that runs containerised applications
   - _worker node_: host the application
   - _master node_: manages worker nodes
+- **Labels v annotations**
+  - Labels: containing identifying information used by selector queries
+  - Annotations: non-identifying information, not used internally for k8s
 
 ### Master Nodes
 
