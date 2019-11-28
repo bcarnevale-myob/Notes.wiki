@@ -64,9 +64,43 @@ Can specify:
 
 ## Config maps
 
+- decouple config artefacts from image content
+- dictionary or congifuration settings
+
+`kubectl create configmap <map-name> <data-source>`
+
+- map name: name you want assigned to the ConfigMap
+- data source: directory file or value to draw the data from
+  - corresponds to a key-value pair in the ConfigMap
+  - key: file name
+  - value: file contents
+- **Can be created via**
+  - directories
+  - files
+
 ## Volumes
 
-## Paramaterize
+- Volumes exist as long as the pod exists
+  - Volume will persist when the container restarts
+- Volume is a directory at its core
+- Support many types of volumes, including configMaps
+- Specified under volumes which is under specs
+
+### Persistent volumes (PV)
+
+- resource in the cluster
+- lifecycle independent of pods
+- **Persistent volume claim (PVC)**:
+  - request for storage by a user
+  - consume PV resources
+  - request specific CPU and memory
+- Provisioned statically:
+  - cluster admin creates a bunch of PV's available on the API
+- Provisioned dynamically:
+  - when no static PV matches the claim, the provisioning is done based on a storage class
+  - to enable, DefaultStorageClass must be enabled by cluster admin
+
+## Parametrize
 
 ## Templating
 
