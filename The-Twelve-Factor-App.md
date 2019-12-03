@@ -111,7 +111,7 @@
 - Following the share-nothing and horizontal partitionable nature of a TFA, means adding concurrency should be simple and reliable
 - Process formation: array of process types and number of processes of each type
 - Should rely on the OS process manager to manage output streams, respond to crashed processes and handle user-initiated restarts and shutdowns
-- "Finding the bottle neck when scaling up"
+- Finding the bottle neck when scaling up > finding that bottle neck means that the scaling up has not beein implemented properly
 
 ## iv. Disposability
 
