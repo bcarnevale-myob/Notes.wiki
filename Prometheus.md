@@ -18,20 +18,35 @@
 
 ### Client Libraries
 
-- Lets you define and expose metrics via a HTTP server 
+- Allows you to define and expose internal metrics via a HTTP server 
+- Instrumentation added to your code to implement Pro metric types
 
 ### Push gateway
 
 - When the nodes are not exposing an endpoint from which the Prom server can collect metrics
-- Useful for one-off jobs
+- Useful for one-off jobs (ephemeral and batch jobs)
+- Allows you to push metrics from jobs which cannot be scraped
+
+### Exporters and integrations
+
+- Export existing metrics from a third-party system as Prom metrics
 
 ### Alert manager
 
 - Stores alert levels
 - Delivers alerts via multiple channels (SMS, email, Slack etc)
+- Handles alerts sent by Prom server
+- **Grouping**: categorises alerts of similar nature into a single notification
+- **Inhibition**: suppressing notifications for certain alerts if certain other alerts are already firing
+  - set in the alert manager config file
+- **Silences**: muting alerts for a given time
+  - based on matchers (matching regex of an active silence)
+  - set in the web UI of the alert manager
+- **Client behaviour**: ??
+- **High Availability**: supports config to create a cluster for high availability
+  - set using the `--cluster-*` flags
 
 ### Visualisation
 
 - UI to check configuration, nodes and graphs
 - Compatible with Grafana
-- 
