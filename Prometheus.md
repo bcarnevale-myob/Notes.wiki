@@ -50,3 +50,7 @@
 
 - UI to check configuration, nodes and graphs
 - Compatible with Grafana
+
+## Security
+
+- 
