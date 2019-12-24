@@ -165,6 +165,8 @@
   1. Finding specific events in the past
   2. Large scale graphing of trends (E.g. requests per minute)
   3. Active alerting
+- Don't confuse logs with metrics
+- Have meaningful logs
 
 ## xii. Admin Processes
 
