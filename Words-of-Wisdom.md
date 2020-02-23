@@ -1,3 +1,4 @@
 - Believe everyone was doing the best that they could at that point in time
 - You can read everything there is to know about something but you need to write it and use it to fully understand it. (Point is, to learn the most you should read, write and use not just do one or two on their own)
 - Pressure is just your own pressure
+- Make sure we catch revolutions at the right time, while limiting the energy we spend chasing fads
